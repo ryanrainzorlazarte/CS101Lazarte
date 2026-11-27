@@ -1,6 +1,6 @@
 ---
 title: "R Lab: Conditional Statements in R"
-author: "Your Name Here"
+author: "Ryan Rainzor A. Lazarte"
 date: "2026-11-27"
 output:
   pdf_document: default
